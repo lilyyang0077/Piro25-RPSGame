@@ -29,7 +29,7 @@ MediaPipe의 Hand Landmarker는 사람 손에서 총 21개의 랜드마크를 �
    
 2. 프로젝트 클론 받기(bash)
 ```
-git clone https://github.com/j2nii/Piro24-RPSGame.git
+git clone https://github.com/lilyyang0077/Piro25-RPSGame.git
 ```
 
 3. 가상환경 세팅은 기존과 동일하게 해주시면 됩니다(bash)
